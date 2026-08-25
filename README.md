@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Full-Stack Authentication System
 
 A full-stack authentication system built with **Next.js** (frontend), **NestJS** (backend), and **PostgreSQL** (database).
@@ -186,3 +187,6 @@ Then visit the frontend URL in your browser and test the flow: register → logi
   netstat -ano | findstr :3000
   taskkill /PID <PID_FROM_ABOVE> /F
   ```
+=======
+# Task1
+>>>>>>> 9fe53a90cb37e2f9db6550b9870944816f36a42a
